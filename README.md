@@ -36,7 +36,7 @@ Parameters to the `<gallery>` tag:
 
 * Add the following to the bottom of your LocalSettings.php: 
 ```php
-$wgPageExchangePackageFiles[] = 'https://raw.githubusercontent.com/WikiTeq/mediawiki-pages-ImageGallery-heald/master/page-exchange.json';
+$wgPageExchangePackageFiles[] = 'https://raw.githubusercontent.com/WikiTeq/mediawiki-pages-HealdImageGallery/master/page-exchange.json';
 ```
 * Navigate to `Special:Packages` and install the package.
 * (Optional) Run `php maintenance/runJobs.php`.
