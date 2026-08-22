@@ -18,17 +18,19 @@
            .addClass('d-flex justify-content-center');
         $(heald_caption).prependTo($('.heald-gallery .container-photo').eq(index));
 
-        // Showcase essay 
-        var ess = document. getElementById('showcase-essay-' + ( index + 1) + '');
+        // Showcase essay
+        var ess = document.getElementById('showcase-essay-' + ( index + 1) + '');
         if($(ess).length){
 
-             var ess_title      = document. getElementById('showcase-title-' + ( index + 1) + ''),
-                 ess_title_text = ess_title.textContent,
-                 ess_title_url  = $('<a href="' + path + '/' + ess_title_text + '">' + ess_title_text + '</a>');
+             var ess_title = document.getElementById('showcase-title-' + ( index + 1) + '');
+             if (ess_title) {
+                 var ess_title_text = ess_title.textContent,
+                     ess_title_url  = $('<a></a>').attr('href', path + '/' + mw.util.wikiUrlencode(ess_title_text)).text(ess_title_text);
 
                  ess_title.innerHTML = "";
                  $(ess_title).prepend(ess_title_url);
-                 $(ess).prependTo($('.heald-gallery .container-photo').eq(index)).toggleClass('d-none d-flex'); 
+                 $(ess).prependTo($('.heald-gallery .container-photo').eq(index)).toggleClass('d-none d-flex');
+             }
         }
  });
 
